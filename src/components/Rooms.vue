@@ -17,7 +17,9 @@ const createRooms = () => {
     }
 }
 
-createRooms()
+createRooms();
+
+
 </script>
 
 <template>
