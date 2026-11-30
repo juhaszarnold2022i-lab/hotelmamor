@@ -24,7 +24,7 @@ createRooms();
 
 <template>
 
-    <div class="room-card">
+    <div v-for="room in rooms.getRooms() " :key="room" class="room-card">2
         <div class="room-card-header">
             <div class="room-icon">
                 <i class="bi bi-person"></i>
@@ -38,21 +38,21 @@ createRooms();
 
         <div class="room-card-body">
             <div class="room-type">
-                Egyágyas
+                {{ room.getRoomType() }}
             </div>
 
             <h5 class="room-title">
-                101. szoba
+                {{ room.getRoomNumber() }}
             </h5>
 
             <div class="room-details">
                 <div class="room-capacity">
                     <i class="bi bi-people"></i>
-                    <span>1 fő</span>
+                    <span>{{ room.getRoomCapacity() }}</span>
                 </div>
 
                 <div class="room-price">
-                    18 900 Ft <span>/ éj</span>
+                   {{ room.getRoomFeePerPerson() }} <span>/ éj</span>
                 </div>
             </div>
         </div>
