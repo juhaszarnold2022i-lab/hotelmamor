@@ -1,4 +1,8 @@
 <script setup>
+import AddAppointment from './components/AddAppointment.vue';
+import FilteredRooms from './components/FilteredRooms.vue';
+import RoomAppointment from './components/RoomAppointment.vue';
+import Rooms from './components/Rooms.vue';
 </script>
 
 <template>
@@ -59,6 +63,11 @@
   </header>
 
   <main>
+    <FilteredRooms/>
+    <Rooms/>
+    <AddAppointment/>
+    <RoomAppointment/>
+
   </main>
 
   <footer class="py-4 mt-5">
