@@ -50,12 +50,8 @@ const onlyAvailable = ref(false)
                 >
                     <option value="">Mindegyik</option>
 
-                    <option
-                        v-for="room in props.source"
-                        :key="room.roomNumber"
-                        :value="room.roomType"
-                    >
-                        {{ room.roomType }}
+                    <option v-for="(item, index) in items" :key="index" >
+                        {{ }}
                     </option>
                 </select>
             </div>
