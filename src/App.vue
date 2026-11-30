@@ -3,6 +3,7 @@ import AddAppointment from './components/AddAppointment.vue';
 import FilteredRooms from './components/FilteredRooms.vue';
 import RoomAppointment from './components/RoomAppointment.vue';
 import Rooms from './components/Rooms.vue';
+
 </script>
 
 <template>

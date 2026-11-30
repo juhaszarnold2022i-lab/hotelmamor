@@ -1,4 +1,4 @@
-export const rooms = [
+ const roomsData = [
   {
     "roomNumber": 101,
     "roomType": "Single",
@@ -120,3 +120,5 @@ export const rooms = [
     "roomFeePerPerson": 4000
   }
 ]
+
+export default roomsData;
