@@ -1,7 +1,17 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
 </script>
 
 <template>
-  <HelloWorld />
+<header>
+<h1></h1>
+</header>
+<main>
+
+</main>
+<footer>
+<p>All rights reserved! &copy; bankitatabanya.hu</p>
+</footer>
 </template>
+
+<style scoped>
+</style>
