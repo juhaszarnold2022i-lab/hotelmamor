@@ -63,7 +63,10 @@ import Rooms from './components/Rooms.vue';
     </div>
   </header>
 
-  <main>
+  <main class="p-5">
+    <p class="alt">ÁTTEKINTÉS</p>
+    <h2>Szobák Elérhetősége</h2>
+    <p class="alt">Válasszon időszakot a pontos foglaltság megtekintéséhez.</p>   
     <FilteredRooms/>
     <Rooms/>
     <AddAppointment/>
@@ -77,6 +80,9 @@ import Rooms from './components/Rooms.vue';
 </template>
 
 <style scoped>
+h2{
+  font-weight: 800;
+}
 .hero-header {
   background: linear-gradient(135deg, #163d34 0%, #1d4a3f 70%, #264d3e 100%);
   color: #ffffff;
