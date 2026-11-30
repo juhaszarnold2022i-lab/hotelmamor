@@ -32,7 +32,7 @@ createRooms();
 
                 <span class="room-status">
                     <span class="status-dot"></span>
-                    Szabad
+                    {{ room.getAvailable()?"Szabad":"Foglalt" }}
                 </span>
             </div>
 

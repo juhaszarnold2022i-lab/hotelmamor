@@ -5,12 +5,12 @@ export default class Room {
 	#roomFeePerPerson;
 	#available;
 	
-	constructor(roomNumber, roomType, roomCapacity, roomFeePerPerson, available) {
+	constructor(roomNumber, roomType, roomCapacity, roomFeePerPerson) {
 		this.setRoomNumber(roomNumber);
 		this.setRoomType(roomType);
 		this.setRoomCapacity(roomCapacity);
 		this.setRoomFeePerPerson(roomFeePerPerson);
-		this.setAvailable(available);
+		this.setAvailable(true);
 		this.setRoomNumber = this.setRoomNumber.bind(this);
 		this.setRoomType = this.setRoomType.bind(this);
 		this.setRoomCapacity = this.setRoomCapacity.bind(this);
