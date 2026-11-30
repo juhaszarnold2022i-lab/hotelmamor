@@ -23,49 +23,48 @@ createRooms();
 </script>
 
 <template>
-
-    <div v-for="room in rooms.getRooms() " :key="room" class="room-card">2
-        <div class="room-card-header">
-            <div class="room-icon">
-                <i class="bi bi-person"></i>
-            </div>
-
-            <span class="room-status">
-                <span class="status-dot"></span>
-                Szabad
-            </span>
-        </div>
-
-        <div class="room-card-body">
-            <div class="room-type">
-                {{ room.getRoomType() }}
-            </div>
-
-            <h5 class="room-title">
-                {{ room.getRoomNumber() }}
-            </h5>
-
-            <div class="room-details">
-                <div class="room-capacity">
-                    <i class="bi bi-people"></i>
-                    <span>{{ room.getRoomCapacity() }}</span>
+    <section class="d-flex flex-wrap gap-5 justify-content-center mb-4">
+        <div v-for="room in rooms.getRooms()" :key="room" class="room-card">
+            <div class="room-card-header">
+                <div class="room-icon">
+                    <i class="bi bi-person"></i>
                 </div>
 
-                <div class="room-price">
-                   {{ room.getRoomFeePerPerson() }} <span>/ éj</span>
+                <span class="room-status">
+                    <span class="status-dot"></span>
+                    Szabad
+                </span>
+            </div>
+
+            <div class="room-card-body">
+                <div class="room-type">
+                    {{ room.getRoomType() }}
+                </div>
+
+                <h5 class="room-title">
+                    {{ room.getRoomNumber() }}
+                </h5>
+
+                <div class="room-details">
+                    <div class="room-capacity">
+                        <i class="bi bi-people"></i>
+                        <span>{{ room.getRoomCapacity() }}</span>
+                    </div>
+
+                    <div class="room-price">
+                        {{ room.getRoomFeePerPerson() }} <span>/ éj</span>
+                    </div>
                 </div>
             </div>
+
+            <button class="btn room-booking-btn">
+                Szoba foglalása
+            </button>
         </div>
-
-        <button class="btn room-booking-btn">
-            Szoba foglalása
-        </button>
-    </div>
-
+    </section>
 </template>
 
 <style scoped>
-
 .room-card {
     width: 100%;
     max-width: 280px;

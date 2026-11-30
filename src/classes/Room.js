@@ -1,58 +1,67 @@
-export default class Room{
-#roomNumber;
-#roomType;
-#roomCapacity;
-#roomFeePerPerson;
+export default class Room {
+	#roomNumber;
+	#roomType;
+	#roomCapacity;
+	#roomFeePerPerson;
+	#available;
+	
+	constructor(roomNumber, roomType, roomCapacity, roomFeePerPerson, available) {
+		this.setRoomNumber(roomNumber);
+		this.setRoomType(roomType);
+		this.setRoomCapacity(roomCapacity);
+		this.setRoomFeePerPerson(roomFeePerPerson);
+		this.setAvailable(available);
+		this.setRoomNumber = this.setRoomNumber.bind(this);
+		this.setRoomType = this.setRoomType.bind(this);
+		this.setRoomCapacity = this.setRoomCapacity.bind(this);
+		this.setRoomFeePerPerson = this.setRoomFeePerPerson.bind(this);
+		this.setAvailable = this.setAvailable.bind(this);
+		this.getRoomNumber = this.getRoomNumber.bind(this);
+		this.getRoomType = this.getRoomType.bind(this);
+		this.getRoomCapacity = this.getRoomCapacity.bind(this);
+		this.getRoomFeePerPerson = this.getRoomFeePerPerson.bind(this);
+		this.getAvailable = this.getAvailable.bind(this);
+	}
 
+	getRoomNumber() {
+		return this.#roomNumber;
+	}
 
-constructor(roomNumber, roomType, roomCapacity, roomFeePerPerson) {
-	this.setRoomNumber(roomNumber);
-	this.setRoomType(roomType);
-	this.setRoomCapacity(roomCapacity);
-	this.setRoomFeePerPerson(roomFeePerPerson);
+	setRoomNumber(roomNumber) {
+		this.#roomNumber = roomNumber;
+	}
 
-    
-	this.setRoomNumber = this.setRoomNumber.bind(this);
-	this.setRoomType = this.setRoomType.bind(this);
-	this.setRoomCapacity = this.setRoomCapacity.bind(this);
-	this.setRoomFeePerPerson = this.setRoomFeePerPerson.bind(this);
-	this.getRoomNumber = this.getRoomNumber.bind(this);
-	this.getRoomType = this.getRoomType.bind(this);
-	this.getRoomCapacity = this.getRoomCapacity.bind(this);
-	this.getRoomFeePerPerson = this.getRoomFeePerPerson.bind(this);
-}
+	getRoomType() {
+		return this.#roomType;
+	}
 
-getRoomNumber() {
-	return this.#roomNumber;
-}
+	setRoomType(roomType) {
+		this.#roomType = roomType;
+	}
 
-setRoomNumber(roomNumber) {
-	this.#roomNumber = roomNumber;
-}
+	getRoomCapacity() {
+		return this.#roomCapacity;
+	}
 
-getRoomType() {
-	return this.#roomType;
-}
+	setRoomCapacity(roomCapacity) {
+		this.#roomCapacity = roomCapacity;
+	}
 
-setRoomType(roomType) {
-	this.#roomType = roomType;
-}
+	getRoomFeePerPerson() {
+		return this.#roomFeePerPerson;
+	}
 
-getRoomCapacity() {
-	return this.#roomCapacity;
-}
+	setRoomFeePerPerson(roomFeePerPerson) {
+		this.#roomFeePerPerson = roomFeePerPerson;
+	}
 
-setRoomCapacity(roomCapacity) {
-	this.#roomCapacity = roomCapacity;
-}
+	getAvailable() {
+		return this.#available;
+	}
 
-getRoomFeePerPerson() {
-	return this.#roomFeePerPerson;
-}
-
-setRoomFeePerPerson(roomFeePerPerson) {
-	this.#roomFeePerPerson = roomFeePerPerson;
-}
+	setAvailable(available) {
+		this.#available = available;
+	}
 
 
 
