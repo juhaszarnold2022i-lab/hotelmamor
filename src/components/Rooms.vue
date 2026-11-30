@@ -18,6 +18,8 @@ const createRooms = () => {
 }
 
 createRooms()
+
+
 </script>
 
 <template>
